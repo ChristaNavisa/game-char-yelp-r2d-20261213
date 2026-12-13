@@ -8,6 +8,7 @@ LINE = (
 
 
 def main():
+    assert 1 <= len(LINE) <= 199
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     try:
         os.makedirs(out_dir, exist_ok=True)
